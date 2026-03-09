@@ -9,35 +9,35 @@ import './App.css';
 const FAKE_PROFILES = [
   {
     id: 1,
-    name: "Daud Si Paling Lucu",
-    age: 21,
-    bio: "Hobi bikin ketawa, tapi sering garing.",
-    img: "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&q=80&w=600",
-    msg: "Seperti nya kamu nggak cocok deh sama yang ini..."
+    name: "Gatot Si Paling Imyut",
+    age: 27,
+    bio: "Hobi nya cari kerja mulu.",
+    img: "/images/backgrounds/man-1.jpeg",
+    msg: "Dia sibuk mulu cari gawe, padahal enak ngepunk"
   },
   {
     id: 2,
-    name: "Alex Si Cool",
-    age: 23,
-    bio: "Diam itu emas, tapi emas itu mahal.",
-    img: "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&q=80&w=600",
-    msg: "Duh, yang ini terlalu kaku buat kamu!"
+    name: "Ambawi",
+    age: 25,
+    bio: "Kayak bukan orang deh dia.",
+    img: "/images/backgrounds/man-2.jpeg",
+    msg: "Duh, ini mah mau meletop"
   },
   {
     id: 3,
-    name: "Bimo Atletis",
-    age: 22,
-    bio: "Lari dari kenyataan sejauh 10km.",
-    img: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=600",
-    msg: "Yakin mau sama yang sibuk latihan terus?"
+    name: "Pahlawan Ngawi.",
+    age: 40,
+    bio: "dia sudah bersejarah untuk melindungi Ngawi dari penjajah.",
+    img: "/images/backgrounds/man-3.jpeg",
+    msg: "Yakin mau sama yang sibuk ngatur strategi?"
   },
   {
     id: 4,
-    name: "Vandi Sang Seniman",
+    name: "Fandi si Karbit",
     age: 24,
-    bio: "Melukis masa lalu yang kelam.",
-    img: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=600",
-    msg: "Eh, yang ini mah asik sendiri sama dunianya."
+    bio: "Suka nya scrool, tapi ganteng.",
+    img: "/images/backgrounds/man-4.jpeg",
+    msg: "Eh, yang ini mah asik sendiri sama dunia fesnuk nya."
   }
 ];
 
@@ -45,8 +45,8 @@ const DEV_PROFILE = {
   id: 99,
   name: "Nopal",
   age: '67',
-  bio: "Orang nya agak freaky, stres sama anime, tapi orang nya effort bangett (paling)",
-  img: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=600"
+  bio: "Orang nya agak freaky, stres sama anime, orang gatau effort, tolol",
+  img: "/images/backgrounds/man-6.jpeg"
 };
 
 const TinderCard = ({ profile, onSwipe, swipeDirection }) => {
